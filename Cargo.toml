@@ -1,0 +1,16 @@
+[package]
+name = "eos-5d3"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Control a Canon EOS 5D Mark III over USB: live view, focus, zoom, exposure and capture"
+license = "LGPL-2.1-or-later"
+repository = "https://github.com/arupkamal/eos-5d3"
+publish = false
+
+[dependencies]
+# USB in pure Rust. No C library to install or bundle.
+nusb = "0.2.9"
+
+[profile.release]
+debug = 1
